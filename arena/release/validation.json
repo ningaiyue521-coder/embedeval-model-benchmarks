@@ -1,0 +1,28 @@
+{
+  "cases": 614,
+  "packagedServerStarts": true,
+  "fullFixtureRuns": [
+    {
+      "fixture": "reference",
+      "cases": 614,
+      "score": 100.0,
+      "errors": 0
+    },
+    {
+      "fixture": "seeded-defect",
+      "cases": 614,
+      "score": 0.0,
+      "errors": 0
+    }
+  ],
+  "packagedAgentCliPassed": true,
+  "packagedMcpPassed": true,
+  "agentHasNoGraderOrQuestionBank": true,
+  "archivesContainNoPrivateRuntimeOrGoldenAnswers": true,
+  "unitChecksPassed": 22,
+  "modelCalls": 0,
+  "realModelFull614RunTested": false,
+  "finalInstalledBinarySmokePassed": true,
+  "serverSha256": "e2098ce96548c65f3c75cd33d0be001d38fc9f162f0628990615ba5c07b6145e",
+  "participantPackageDownloadTested": true
+}

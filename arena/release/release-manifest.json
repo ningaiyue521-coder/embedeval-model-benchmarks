@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0",
+  "cases": 614,
+  "modelCalls": 0,
+  "includesReferenceAnswers": false,
+  "includesUserCredentials": false,
+  "pyinstaller": "6.22.3",
+  "artifacts": [
+    {
+      "file": "EmbedEval-Arena-0.1.0-Windows-x64.zip",
+      "size": 25680063,
+      "sha256": "01bd0267100180470d9335205e50a04f673fac178a146037e7cad06e6b89b3de"
+    },
+    {
+      "file": "EmbedEval-Arena-0.1.0-source.zip",
+      "size": 1139963,
+      "sha256": "6c169cf7fc0536b2b9046aaab46883a102f8dc6d0e549f4b1ecfd638b119fd9b"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+var/
+dist/
+build/
+.build-venv/
+*.spec
+__pycache__/
+EmbedEval-data/
+*.key
+*.url
+ready.json
+*Participant*.zip

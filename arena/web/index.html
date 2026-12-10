@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light"><title>EmbedEval · 嵌入式模型评测台</title>
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/"><span class="brand-mark">E<span>·</span></span><span>EmbedEval<small>嵌入式模型评测</small></span></a>
+    <div class="nav-label">工作空间</div>
+    <nav aria-label="主导航">
+      <button class="nav-item active" data-tab="runs"><span>◫</span>评测概览</button>
+      <button class="nav-item" data-tab="rankings"><span>▤</span>模型排行榜</button>
+      <button class="nav-item" data-tab="guide"><span>⌘</span>助手接入指南</button>
+    </nav>
+    <div class="sidebar-card"><span class="tiny-label">固定测试集</span><strong>614<span>道题</span></strong><p id="dataset-sdks">Embedded Linux<br>Zephyr · ESP-IDF</p><div class="sidebar-line"></div><p>每题保留首次答案<br>原始答卷与结果可导出</p></div>
+    <div class="sidebar-footer"><span class="connection-dot"></span><span id="connection">正在连接评分服务</span><small>EmbedEval Arena v0.1</small></div>
+  </aside>
+  <main>
+    <header class="topbar"><div class="breadcrumbs">工作空间 <span>/</span> <b id="current-title">评测概览</b></div><div class="top-actions"><span class="pill" id="access-mode">只读视图</span><span id="updated">—</span><button class="button ghost small" id="owner-login">管理入口</button></div></header>
+    <section class="page-heading"><div><div class="eyebrow">EMBEDDED MODEL BENCHMARK</div><h1 id="page-title">嵌入式模型评测台</h1><p id="page-subtitle">创建一个评测入口，让模型助手自行接入。进度、判分与排名在这里更新。</p></div><button class="button primary" id="create-run"><span>＋</span> 创建评测入口</button></section>
+    <section class="stats" aria-label="评测统计"><article class="stat"><div>冻结题库 <span>◇</span></div><strong id="stat-catalog">614</strong><small id="catalog-description">固定题面与固定评分规则</small></article><article class="stat"><div>进行中的评测 <span>◷</span></div><strong id="stat-running">0</strong><small>包括等待模型接入的轮次</small></article><article class="stat"><div>已完成轮次 <span>✓</span></div><strong id="stat-complete">0</strong><small>相同协议下进入对应榜单</small></article><article class="stat"><div>累计锁定首答 <span>↗</span></div><strong id="stat-answers">0</strong><small>原始回答持久保存，不可覆盖</small></article></section>
+    <div class="scope-note"><span class="scope-icon">i</span><div><strong>这里显示的是固定 L0 / L3 静态规则分。</strong><span> 没有编译、仿真或实板验证；分数不等同于实际固件修复率。</span></div><a href="#guide" id="protocol-link">查看测试规则 ↗</a></div>
+
+    <section class="tab-panel" id="panel-runs">
+      <div class="section-heading"><div><h2>评测轮次 <span class="count" id="run-count">0</span></h2><p>关闭页面不影响已保存的答卷；模型助手可以使用同一链接接着跑。</p></div><span class="live-label"><i></i> 自动更新</span></div>
+      <div id="runs-list"></div>
+      <section id="run-detail" class="card detail hidden" aria-label="评测详情"></section>
+    </section>
+
+    <section class="tab-panel hidden" id="panel-rankings"><div class="section-heading"><div><h2>模型排行榜</h2><p>只排列完整、无判题异常的轮次；不同题目范围与上下文模式分别比较。</p></div><div class="filters"><select id="ranking-preset" aria-label="榜单题目范围"><option value="full">完整 614 题</option><option value="starter">10 题预检</option></select><select id="ranking-context" aria-label="榜单上下文模式"><option value="fresh">独立上下文声明</option><option value="shared">同一上下文连续答题</option></select></div></div><div class="card table-card"><table><thead><tr><th>名次</th><th>模型 / 档位</th><th>通过题数</th><th>规则分</th><th>平台与身份</th><th>完成时间</th></tr></thead><tbody id="ranking-rows"></tbody></table><div id="rank-empty" class="empty-state"><div class="empty-icon">▤</div><h3>等待第一份完整成绩</h3><p>未完成、已停止或存在判题异常的轮次会留在评测概览中，不提前参与排名。</p></div></div></section>
+
+    <section class="tab-panel hidden" id="panel-guide"><div class="section-heading"><div><h2>把入口交给模型，进度交给这里。</h2><p>适用于支持终端、HTTP 工具或 MCP 的 Codex、反重力及其他模型助手。</p></div></div><div class="guide-grid"><article class="card guide-card"><span class="step-number">01</span><h3>创建并复制邀请</h3><p>选择完整 614 题或 10 题预检。把邀请链接和自动生成的说明交给参测模型助手。</p></article><article class="card guide-card"><span class="step-number">02</span><h3>助手登记并逐题作答</h3><p>助手填写实际模型与思考档位。独立上下文模式下，每题使用新的答题会话，协调者只负责分发、收集和交卷。</p></article><article class="card guide-card"><span class="step-number">03</span><h3>自动评分与完整排名</h3><p>首次原始回答先保存，再自动评分。程序重启、网络重传不会解锁首答；做完后按同一协议排名。</p></article></div><article class="card rules-card"><h3>公平比较的几个边界</h3><ul><li>不给答题会话参考代码、评分源码、历史答卷或逐题反馈。</li><li>领题即占用本题的唯一尝试；失败、拒答和中断要如实记录，不能换一份答案再来。</li><li>模型身份、独立上下文和 token 用量来自助手声明，本程序不能认证平台内部行为。</li><li>同一聊天连续答题可单独测试，但不与独立上下文轮次混排。</li><li>10 题预检与 614 题完整测试分榜；旧项目历史成绩不会自动合并进来。</li><li>模型生成使用你所在平台的额度，评分程序本身不调用付费模型。</li></ul><h3>给本机助手与云端助手的链接不同</h3><p>本机 Codex / 反重力可以访问本机邀请链接。云端助手不能访问你电脑上的 127.0.0.1；需要部署评分服务并使用可访问的 HTTPS 地址。程序包包含部署说明，默认只在本机运行。</p><h3>接口与 MCP</h3><p>邀请页提供完整领题协议和 Python 客户端下载；分发包包含只绑定单次邀请的 MCP 标准输入输出桥接器。答题接口只确认保存，逐题判分仅管理入口可见。</p></article></section>
+    <footer class="page-footer"><span>基于冻结版本的公开 EmbedEval Bugfix 变体 · 独立评测工具，非官方榜单</span><span id="revision">—</span></footer>
+  </main>
+
+  <dialog id="create-dialog"><form id="create-form"><div class="dialog-heading"><div><span class="eyebrow">NEW EVALUATION</span><h2>创建一个评测入口</h2></div><button type="button" class="icon-button close-dialog" aria-label="关闭">×</button></div><label>轮次名称<input id="run-title" maxlength="160" placeholder="例如：Gemini 4 Neon Medium 首次评测"></label><label>题目范围<select id="run-preset"><option value="full">完整 614 题 · 正式测试</option><option value="starter">先做 10 题预检 · 单独榜单</option></select></label><label>上下文模式<select id="run-context"><option value="fresh">每题独立上下文（推荐）</option><option value="shared">同一聊天连续答题（单独比较）</option></select></label><p class="field-help">独立模式要求助手为每题创建全新答题会话。隔离情况会记录为助手声明。</p><label>最多同时进行的题数<input id="run-workers" type="number" min="1" max="32" value="4"></label><div class="form-note">创建入口不消耗模型额度。模型名称与档位由接入的助手登记后锁定。</div><p class="form-error" id="create-error"></p><div class="dialog-actions"><button type="button" class="button ghost close-dialog">取消</button><button type="submit" class="button primary" id="create-submit">创建并生成链接</button></div></form></dialog>
+  <dialog id="invite-dialog"><div class="dialog-heading"><div><span class="eyebrow">READY TO CONNECT</span><h2>把这段话发给参测模型</h2></div><button class="icon-button close-dialog" aria-label="关闭">×</button></div><p class="muted">邀请仅用于这一轮评测，不包含管理权限或参考答案。也可下载只含本轮邀请和接入工具的参测包。</p><textarea id="invite-message" rows="10" readonly aria-label="给参测模型的邀请说明"></textarea><div class="dialog-actions"><button class="button ghost close-dialog">稍后再发</button><button class="button ghost" id="download-participant">下载参测包</button><button class="button primary" id="copy-invite">复制完整邀请</button></div></dialog>
+  <dialog id="owner-dialog"><form id="owner-form"><div class="dialog-heading"><h2>打开管理入口</h2><button type="button" class="icon-button close-dialog" aria-label="关闭">×</button></div><p class="muted">使用启动程序给出的管理链接，或输入数据目录 owner.key 中的管理码。参测邀请不能用作管理码。</p><label>管理码<input id="owner-value" type="password" autocomplete="off"></label><p class="form-error" id="owner-error"></p><div class="dialog-actions"><button class="button primary" type="submit">进入管理视图</button></div></form></dialog>
+  <dialog id="answer-dialog" class="wide-dialog"><div class="dialog-heading"><h2 id="answer-title">首次答卷</h2><button class="icon-button close-dialog" aria-label="关闭">×</button></div><div id="answer-summary" class="muted"></div><pre id="answer-text"></pre><h3>冻结规则检查</h3><pre id="answer-checks"></pre></dialog>
+  <nav class="mobile-nav" aria-label="手机导航"><button class="active" data-tab="runs"><span>◫</span>评测概览</button><button data-tab="rankings"><span>▤</span>排行榜</button><button data-tab="guide"><span>⌘</span>接入指南</button></nav>
+  <div id="toast" role="status" class="toast hidden"></div>
+</body></html>
