@@ -6,7 +6,7 @@
 
 | 题库 | 已测模型 | 已测档位组合 | 计分题次 |
 |:---:|:---:|:---:|:---:|
-| **614 题** | **11 款** | **39 组** | **23,946** |
+| **614 题** | **12 款** | **40 组** | **24,560** |
 
 > 冻结 **L0 静态检查 + L3 规则检查**；未编译、仿真或实机验证。规则分不等于真实修复率，本项目不是 EmbedEval 官方榜单。
 
@@ -16,6 +16,7 @@
 
 | 模型 | Low | High | Xhigh（极高） | Max |
 |:---|---:|---:|---:|---:|
+| Gemini 4 Hydrogen | — | **94.14 / 578**\* | — | — |
 | GPT-6.2 Astra | 90.23 / 554 | 91.69 / 563 | 92.51 / 568 | **93.32 / 573** |
 | GPT-6.2 Sol | 86.32 / 530 | 90.39 / 555 | 90.88 / 558 | **92.02 / 565** |
 | GPT-6 Astra | 91.04 / 559 | 91.21 / 560 | **91.86 / 564** | **91.86 / 564** |
@@ -28,9 +29,11 @@
 | GPT-6 Luna | 80.29 / 493 | **81.92 / 503** | 81.11 / 498 | 81.76 / 502 |
 | GPT-5.6 Luna | 78.18 / 480 | 77.20 / 474 | **79.15 / 486** | 78.83 / 484 |
 
-![各模型最高已测规则分，统一以 614 题为分母，档位分别标注](assets/best-complete-scores-20261119.svg)
+\* **Gemini 4 Hydrogen** 为全量 614 题混合续跑成绩：Q1–Q328 使用 Cursor CLI `xhigh`（307/328 = 93.60），Q329–Q614 使用 Antigravity `high`（271/286 = 94.76），合并通过 **578/614（94.14 分）**。
 
-**2026-12-10 更新：**补全 **Gemini 4 Hydrogen** 未完成的 614 题实测。前 328 题（Cursor CLI `xhigh`，2026-12-03 预算暂停）通过 **307/328（93.60 分）**；后 286 题（Q329–Q614，Antigravity `high` 续跑补全）通过 **271/286（94.76 分）**；合并 614 题总计 **578/614（94.14 分）**。因两段使用不同推理档位与运行器（`xhigh` Cursor CLI + `high` Antigravity），单列报告呈现，不混入上方 Codex CLI 单一档位主表。[续跑与合并详细报告](results/gemini-4-hydrogen-antigravity-continuation-20261207.md) · [前 328 题同题对比](results/matched-328-model-comparison-20261203.md)
+![各模型最高已测规则分，统一以 614 题为分母，档位分别标注](assets/best-complete-scores-20261210.svg)
+
+**2026-12-10 更新：**将 **Gemini 4 Hydrogen** 纳入主表与总排名第 1（**578/614 = 94.14 分**）。前 328 题来自 Cursor CLI `xhigh`（2026-12-03 预算暂停，307/328 = 93.60）；后 286 题（Q329–Q614）由 Antigravity `high` 独立单题会话续跑补全（271/286 = 94.76）。[续跑与合并详细报告](results/gemini-4-hydrogen-antigravity-continuation-20261207.md) · [前 328 题同题对比](results/matched-328-model-comparison-20261203.md)
 
 **2026-11-19 更新**　补齐 GPT-6.2 Astra 的 High、Max，两款 GPT-6.2 模型共 8 组、4,912 份首答。[成绩与答卷](results/gpt-6.2-sol-astra-20261118.md)
 
@@ -40,16 +43,17 @@
 
 **2026-10-14 更新：**Grok 4.7 High 纳入总表，540 题通过，**87.95 分**。611 题有首答，3 次尝试无有效最终答案计 0 分，未重答。旧的 88.38 分只反映已答题比例，不作为本榜成绩。[Grok 详细报告](results/grok-4.7-high-stopped-20261014.md)
 
-[总表机器可读数据](results/all-models-summary-20261118.json) · [Low/XHigh 均分排名](results/rankings-20261118.md#low-与-xhigh-均分排名) · [Max 档排名](results/rankings-20261118.md#max-档排名) · [历史价格](results/seven-models-scores-prices-20261009.md) · [历史耗时](results/seven-models-speed-20261009.md)
+[总表机器可读数据](results/all-models-summary-20261210.json) · [最新总排名与档位排名](results/rankings-20261210.md) · [Low/XHigh 均分排名](results/rankings-20261210.md#low-与-xhigh-均分排名) · [Max 档排名](results/rankings-20261210.md#max-档排名) · [历史价格](results/seven-models-scores-prices-20261009.md) · [历史耗时](results/seven-models-speed-20261009.md)
 
 ## 报告导航
 
 | 内容 | 报告 | 口径 |
 |:---|:---|:---|
+| 12 款模型成绩总表 | [汇总数据](results/all-models-summary-20261210.json) | 40 组全量 614 题成绩（含 Hydrogen 混合续跑） |
+| 最新总排名与档位排名 | [当前排名](results/rankings-20261210.md) | 统一分母 614 |
 | Gemini 4 Hydrogen 续跑合并 | [614 题成绩](results/gemini-4-hydrogen-antigravity-continuation-20261207.md) | Q1–Q328 Cursor `xhigh`（307/328）+ Q329–Q614 Antigravity `high`（271/286），合并 578/614（94.14） |
 | Gemini 4 Hydrogen · 328 题预算暂停 | [暂停报告](results/gemini-4-hydrogen-xhigh-cursor-budget-stop-20261203.md) · [同题对比](results/matched-328-model-comparison-20261203.md) | 仅 Q1–Q328 局部子集（307/328 = 93.60） |
-| 11 款模型成绩总表 | [汇总数据](results/all-models-summary-20261118.json) | 39 个档位组合，统一分母 614 |
-| Low/XHigh 均分与 Max 排名 | [当前档位排名](results/rankings-20261118.md) | 统一分母 614 |
+| 历史 11 款模型总表（2026-11-18） | [历史汇总](results/all-models-summary-20261118.json) · [历史排名](results/rankings-20261118.md) | 39 个纯 Codex CLI 档位组合 |
 | GPT-6.2 Sol / Astra | [详细成绩](results/gpt-6.2-sol-astra-20261118.md) | 8 组 × 614 题，首次答案与逐题核验 |
 | 2026-11-06 补齐九档 | [新增成绩](results/missing-nine-tiers-20261106.md) | 9 组 × 614 题，首次答案与逐题核验 |
 | Grok 4.7 High | [614 题成绩](results/grok-4.7-high-stopped-20261014.md) | 540 题通过，3 次无有效答案计 0 |
@@ -87,6 +91,7 @@ python verify_grok_stopped.py
 python verify_combined_summary.py
 python verify_missing_results.py
 python verify_gpt62_results.py
+python verify_hydrogen_results.py
 ```
 
 <details>
