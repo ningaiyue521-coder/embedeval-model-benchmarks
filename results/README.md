@@ -2,6 +2,8 @@
 
 | 状态 | 报告 | 机器可读数据 |
 |---|---|---|
+| Gemini 4 Hydrogen · 混合续跑 614 题 | [Antigravity 续跑与合并](gemini-4-hydrogen-antigravity-continuation-20261207.md) | [JSON](gemini-4-hydrogen-antigravity-continuation-20261207.json) |
+| Gemini 4 Hydrogen · 328 题局部子集 | [Cursor 预算暂停](gemini-4-hydrogen-xhigh-cursor-budget-stop-20261203.md) · [同题对比](matched-328-model-comparison-20261203.md) | [暂停 JSON](gemini-4-hydrogen-xhigh-cursor-budget-stop-20261203.json) · [对比 JSON](matched-328-model-comparison-20261203.json) |
 | 主表 · 11 款模型、39 组档位 | [返回首页](../README.md) | [统一分母 614 的汇总](all-models-summary-20261118.json) |
 | 当前档位排名 | [Low/XHigh 均分与 Max](./rankings-20261118.md) | [汇总数据](all-models-summary-20261118.json) |
 | GPT-6.2 成绩 · 8 组 × 614 题 | [Sol 与 Astra](gpt-6.2-sol-astra-20261118.md) | [JSON](gpt-6.2-sol-astra-20261118.json) |

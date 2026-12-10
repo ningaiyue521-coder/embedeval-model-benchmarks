@@ -1,0 +1,62 @@
+{
+  "continuation": {
+    "round": "antigravity-hydrogen-high-329-614-20261207",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "high",
+    "harness": "Antigravity",
+    "ordinals": "329-614",
+    "total": 286,
+    "passed": 271,
+    "failed": 15,
+    "score100": 94.76,
+    "bySdk": {
+      "embedded-linux": {
+        "total": 251,
+        "passed": 237
+      },
+      "esp-idf": {
+        "total": 2,
+        "passed": 2
+      },
+      "zephyr": {
+        "total": 33,
+        "passed": 32
+      }
+    },
+    "errors": []
+  },
+  "previousPartial": {
+    "file": "20261203-gemini-4-hydrogen-xhigh-cursor-partial.jsonl",
+    "model": "Gemini 4 Hydrogen",
+    "effort": "xhigh",
+    "harness": "Cursor CLI",
+    "ordinals": "1-328",
+    "total": 328,
+    "passed": 307,
+    "score100": 93.6
+  },
+  "merged": {
+    "file": "20261207-gemini-4-hydrogen-merged-614.jsonl",
+    "total": 614,
+    "passed": 578,
+    "failed": 36,
+    "score100": 94.14,
+    "bySdk": {
+      "zephyr": {
+        "total": 43,
+        "passed": 41
+      },
+      "embedded-linux": {
+        "total": 569,
+        "passed": 535
+      },
+      "esp-idf": {
+        "total": 2,
+        "passed": 2
+      }
+    },
+    "note": "Hybrid continuation: Q1-Q328 from Cursor CLI (xhigh), Q329-Q614 from Antigravity (high)."
+  },
+  "scope": "仅官方 L0 静态检查 + L3 规则检查；未编译、未仿真、未实机验证",
+  "revision": "fdbcb9b93476149cce2d395532bf5164811fe053"
+}

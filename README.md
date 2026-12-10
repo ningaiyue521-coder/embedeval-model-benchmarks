@@ -30,6 +30,8 @@
 
 ![各模型最高已测规则分，统一以 614 题为分母，档位分别标注](assets/best-complete-scores-20261119.svg)
 
+**2026-12-10 更新：**补全 **Gemini 4 Hydrogen** 未完成的 614 题实测。前 328 题（Cursor CLI `xhigh`，2026-12-03 预算暂停）通过 **307/328（93.60 分）**；后 286 题（Q329–Q614，Antigravity `high` 续跑补全）通过 **271/286（94.76 分）**；合并 614 题总计 **578/614（94.14 分）**。因两段使用不同推理档位与运行器（`xhigh` Cursor CLI + `high` Antigravity），单列报告呈现，不混入上方 Codex CLI 单一档位主表。[续跑与合并详细报告](results/gemini-4-hydrogen-antigravity-continuation-20261207.md) · [前 328 题同题对比](results/matched-328-model-comparison-20261203.md)
+
 **2026-11-19 更新**　补齐 GPT-6.2 Astra 的 High、Max，两款 GPT-6.2 模型共 8 组、4,912 份首答。[成绩与答卷](results/gpt-6.2-sol-astra-20261118.md)
 
 **2026-11-06 更新：**补齐 9 个档位组合，新增 5,526 份首次答案，全部核验并按冻结 L0/L3 规则重评一致。[新增成绩与耗时](results/missing-nine-tiers-20261106.md)。
@@ -44,6 +46,8 @@
 
 | 内容 | 报告 | 口径 |
 |:---|:---|:---|
+| Gemini 4 Hydrogen 续跑合并 | [614 题成绩](results/gemini-4-hydrogen-antigravity-continuation-20261207.md) | Q1–Q328 Cursor `xhigh`（307/328）+ Q329–Q614 Antigravity `high`（271/286），合并 578/614（94.14） |
+| Gemini 4 Hydrogen · 328 题预算暂停 | [暂停报告](results/gemini-4-hydrogen-xhigh-cursor-budget-stop-20261203.md) · [同题对比](results/matched-328-model-comparison-20261203.md) | 仅 Q1–Q328 局部子集（307/328 = 93.60） |
 | 11 款模型成绩总表 | [汇总数据](results/all-models-summary-20261118.json) | 39 个档位组合，统一分母 614 |
 | Low/XHigh 均分与 Max 排名 | [当前档位排名](results/rankings-20261118.md) | 统一分母 614 |
 | GPT-6.2 Sol / Astra | [详细成绩](results/gpt-6.2-sol-astra-20261118.md) | 8 组 × 614 题，首次答案与逐题核验 |
@@ -109,4 +113,4 @@ macOS/Linux 用 `source .venv/bin/activate` 激活。`run` 会消耗账户额度
 
 基于 [EmbedEval](https://github.com/Ecro/embedeval) 提交 [`fdbcb9b`](https://github.com/Ecro/embedeval/tree/fdbcb9b93476149cce2d395532bf5164811fe053)：219 个基础案例生成 614 个变体，并非 614 个独立工程任务。
 
-Apache-2.0 · [LICENSE](LICENSE) · [NOTICE](NOTICE) · **2026-11-19**
+Apache-2.0 · [LICENSE](LICENSE) · [NOTICE](NOTICE) · **2026-12-10**
