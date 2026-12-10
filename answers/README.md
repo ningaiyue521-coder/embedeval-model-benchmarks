@@ -68,3 +68,7 @@ Sol 和 Astra 共 4,912 份首答，覆盖两款模型各四档。运行 `python
 - [20261203-gemini-4-hydrogen-xhigh-cursor-partial.jsonl](20261203-gemini-4-hydrogen-xhigh-cursor-partial.jsonl) · 328 份（Q1–Q328，Cursor CLI `xhigh`，因预算暂停，通过 307/328）。
 - [20261207-gemini-4-hydrogen-high-antigravity-329-614.jsonl](20261207-gemini-4-hydrogen-high-antigravity-329-614.jsonl) · 286 份（Q329–Q614，Antigravity `high` 续跑补全，通过 271/286）。
 - [20261207-gemini-4-hydrogen-merged-614.jsonl](20261207-gemini-4-hydrogen-merged-614.jsonl) · 614 份（上述两段按题序合并，合计通过 578/614 = 94.14 分；各自保留原始 `effort` 与 `harness` 字段）。
+
+## 2026-12-10 Gemini 4 Neon (Medium)
+
+- [20261210-gemini-4-neon-medium-antigravity.jsonl](20261210-gemini-4-neon-medium-antigravity.jsonl) · 614 份（Antigravity 纯 `medium` 完整 614 题单次首答，通过 **581/614 = 94.63 分**，运行 `python verify_neon_results.py` 核验）。

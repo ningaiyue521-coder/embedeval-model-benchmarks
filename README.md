@@ -6,7 +6,7 @@
 
 | 题库 | 已测模型 | 已测档位组合 | 计分题次 |
 |:---:|:---:|:---:|:---:|
-| **614 题** | **12 款** | **40 组** | **24,560** |
+| **614 题** | **13 款** | **41 组** | **25,174** |
 
 > 冻结 **L0 静态检查 + L3 规则检查**；未编译、仿真或实机验证。规则分不等于真实修复率，本项目不是 EmbedEval 官方榜单。
 
@@ -14,24 +14,27 @@
 
 所有已测档位统一以 **614 题为分母**。表格显示「百分制规则分 / 通过题数」；`—` 表示未测。按各模型**最高已测档位**排序，高亮该档成绩；High、Xhigh、Max 分列，不视作相同推理设置。
 
-| 模型 | Low | High | Xhigh（极高） | Max |
-|:---|---:|---:|---:|---:|
-| Gemini 4 Hydrogen | — | **94.14 / 578**\* | — | — |
-| GPT-6.2 Astra | 90.23 / 554 | 91.69 / 563 | 92.51 / 568 | **93.32 / 573** |
-| GPT-6.2 Sol | 86.32 / 530 | 90.39 / 555 | 90.88 / 558 | **92.02 / 565** |
-| GPT-6 Astra | 91.04 / 559 | 91.21 / 560 | **91.86 / 564** | **91.86 / 564** |
-| GPT-6.1 Sol | 90.72 / 557 | 91.04 / 559 | 91.37 / 561 | **91.86 / 564** |
-| GPT-6 Sol | 86.81 / 533 | 88.76 / 545 | 88.27 / 542 | **89.74 / 551** |
-| GPT-6.1 Terra | 85.02 / 522 | 85.83 / 527 | 86.97 / 534 | **88.44 / 543** |
-| GPT-5.5 | 84.85 / 521 | — | **88.11 / 541** | — |
-| Grok 4.7 | — | **87.95 / 540** | — | — |
-| GPT-5.6 Sol | 83.88 / 515 | 85.18 / 523 | 86.81 / 533 | **87.62 / 538** |
-| GPT-6 Luna | 80.29 / 493 | **81.92 / 503** | 81.11 / 498 | 81.76 / 502 |
-| GPT-5.6 Luna | 78.18 / 480 | 77.20 / 474 | **79.15 / 486** | 78.83 / 484 |
+| 模型 | Low | Medium | High | Xhigh（极高） | Max |
+|:---|---:|---:|---:|---:|---:|
+| Gemini 4 Neon | — | **94.63 / 581** | — | — | — |
+| Gemini 4 Hydrogen | — | — | **94.14 / 578**\* | — | — |
+| GPT-6.2 Astra | 90.23 / 554 | — | 91.69 / 563 | 92.51 / 568 | **93.32 / 573** |
+| GPT-6.2 Sol | 86.32 / 530 | — | 90.39 / 555 | 90.88 / 558 | **92.02 / 565** |
+| GPT-6 Astra | 91.04 / 559 | — | 91.21 / 560 | **91.86 / 564** | **91.86 / 564** |
+| GPT-6.1 Sol | 90.72 / 557 | — | 91.04 / 559 | 91.37 / 561 | **91.86 / 564** |
+| GPT-6 Sol | 86.81 / 533 | — | 88.76 / 545 | 88.27 / 542 | **89.74 / 551** |
+| GPT-6.1 Terra | 85.02 / 522 | — | 85.83 / 527 | 86.97 / 534 | **88.44 / 543** |
+| GPT-5.5 | 84.85 / 521 | — | — | **88.11 / 541** | — |
+| Grok 4.7 | — | — | **87.95 / 540** | — | — |
+| GPT-5.6 Sol | 83.88 / 515 | — | 85.18 / 523 | 86.81 / 533 | **87.62 / 538** |
+| GPT-6 Luna | 80.29 / 493 | — | **81.92 / 503** | 81.11 / 498 | 81.76 / 502 |
+| GPT-5.6 Luna | 78.18 / 480 | — | 77.20 / 474 | **79.15 / 486** | 78.83 / 484 |
 
-\* **Gemini 4 Hydrogen** 为全量 614 题混合续跑成绩：Q1–Q328 使用 Cursor CLI `xhigh`（307/328 = 93.60），Q329–Q614 使用 Antigravity `high`（271/286 = 94.76），合并通过 **578/614（94.14 分）**。
+\* **Gemini 4 Hydrogen** 为全量 614 题混合续跑成绩：Q1–Q328 使用 Cursor CLI `xhigh`（307/328 = 93.60），Q329–Q614 使用 Antigravity `high`（271/286 = 94.76），合并通过 **578/614（94.14 分）**。**Gemini 4 Neon** 为 Antigravity 下的纯单一档位 `medium` 完整 614 题实测（**581/614 = 94.63 分**）。
 
-![各模型最高已测规则分，统一以 614 题为分母，档位分别标注](assets/best-complete-scores-20261210.svg)
+![各模型最高已测规则分，统一以 614 题为分母，档位分别标注](assets/best-complete-scores-20261210-neon.svg)
+
+**2026-12-10 更新（Neon）：**新增 **Gemini 4 Neon (Medium)** 完整 614 题单次实测（Antigravity 独立会话、0 错误、0 空答卷），通过 **581/614（94.63 分）**，位列总榜第 1。[Neon 详细报告](results/gemini-4-neon-medium-antigravity-20261210.md)
 
 **2026-12-10 更新：**将 **Gemini 4 Hydrogen** 纳入主表与总排名第 1（**578/614 = 94.14 分**）。前 328 题来自 Cursor CLI `xhigh`（2026-12-03 预算暂停，307/328 = 93.60）；后 286 题（Q329–Q614）由 Antigravity `high` 独立单题会话续跑补全（271/286 = 94.76）。[续跑与合并详细报告](results/gemini-4-hydrogen-antigravity-continuation-20261207.md) · [前 328 题同题对比](results/matched-328-model-comparison-20261203.md)
 
@@ -43,14 +46,15 @@
 
 **2026-10-14 更新：**Grok 4.7 High 纳入总表，540 题通过，**87.95 分**。611 题有首答，3 次尝试无有效最终答案计 0 分，未重答。旧的 88.38 分只反映已答题比例，不作为本榜成绩。[Grok 详细报告](results/grok-4.7-high-stopped-20261014.md)
 
-[总表机器可读数据](results/all-models-summary-20261210.json) · [最新总排名与档位排名](results/rankings-20261210.md) · [Low/XHigh 均分排名](results/rankings-20261210.md#low-与-xhigh-均分排名) · [Max 档排名](results/rankings-20261210.md#max-档排名) · [历史价格](results/seven-models-scores-prices-20261009.md) · [历史耗时](results/seven-models-speed-20261009.md)
+[总表机器可读数据](results/all-models-summary-20261210-neon.json) · [最新总排名与档位排名](results/rankings-20261210.md) · [Low/XHigh 均分排名](results/rankings-20261210.md#low-与-xhigh-均分排名) · [Max 档排名](results/rankings-20261210.md#max-档排名) · [历史价格](results/seven-models-scores-prices-20261009.md) · [历史耗时](results/seven-models-speed-20261009.md)
 
 ## 报告导航
 
 | 内容 | 报告 | 口径 |
 |:---|:---|:---|
-| 12 款模型成绩总表 | [汇总数据](results/all-models-summary-20261210.json) | 40 组全量 614 题成绩（含 Hydrogen 混合续跑） |
+| 13 款模型成绩总表 | [汇总数据](results/all-models-summary-20261210-neon.json) | 41 组全量 614 题成绩（含 Neon Medium 与 Hydrogen 混合续跑） |
 | 最新总排名与档位排名 | [当前排名](results/rankings-20261210.md) | 统一分母 614 |
+| Gemini 4 Neon (Medium) | [614 题成绩](results/gemini-4-neon-medium-antigravity-20261210.md) | Antigravity 纯 `medium` 全量 614 题（581/614 = 94.63） |
 | Gemini 4 Hydrogen 续跑合并 | [614 题成绩](results/gemini-4-hydrogen-antigravity-continuation-20261207.md) | Q1–Q328 Cursor `xhigh`（307/328）+ Q329–Q614 Antigravity `high`（271/286），合并 578/614（94.14） |
 | Gemini 4 Hydrogen · 328 题预算暂停 | [暂停报告](results/gemini-4-hydrogen-xhigh-cursor-budget-stop-20261203.md) · [同题对比](results/matched-328-model-comparison-20261203.md) | 仅 Q1–Q328 局部子集（307/328 = 93.60） |
 | 历史 11 款模型总表（2026-11-18） | [历史汇总](results/all-models-summary-20261118.json) · [历史排名](results/rankings-20261118.md) | 39 个纯 Codex CLI 档位组合 |
@@ -92,6 +96,7 @@ python verify_combined_summary.py
 python verify_missing_results.py
 python verify_gpt62_results.py
 python verify_hydrogen_results.py
+python verify_neon_results.py
 ```
 
 <details>
