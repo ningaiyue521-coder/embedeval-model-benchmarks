@@ -1,0 +1,49 @@
+{
+  "caseDate": "2026-12-10",
+  "platform": "Windows x64",
+  "appVersion": "2.39.0",
+  "languageServer": {
+    "size": 223221400,
+    "originalSha256": "967e455eb334c50c37c213663dd805c78ddbf530f46c47c3ab16931541927f7c",
+    "patchedSha256": "e021a56e4faba0f102de7272b9f73b13ffa67238264360d8929e141676fe22d5",
+    "equalLengthFieldReplacements": 30
+  },
+  "before": {
+    "tokenPresent": true,
+    "authStatusHttp": 200,
+    "telemetry": "reason=ineligible valid=false",
+    "ineligible": true,
+    "hasValidAuthSetToTrue": false
+  },
+  "after": {
+    "installedFileAuthStatusHttp": [
+      200,
+      200,
+      200
+    ],
+    "installedFileHasValidAuth": [
+      true,
+      true,
+      true
+    ],
+    "modelMetadataHttp": 200,
+    "modelGenerationTested": false,
+    "modelGenerationRequests": 0
+  },
+  "networkObservation": {
+    "systemCountryCode": "US",
+    "localProxyCountryCode": "US",
+    "completeIpAddressesPublished": false
+  },
+  "scope": "One previously verified account and network path; client login validity and metadata only. Not proof of server-side eligibility or model generation.",
+  "containsAccountIdentifiersOrCredentials": false,
+  "helperValidation": {
+    "date": "2026-12-11",
+    "offlineUnitChecksPassed": 8,
+    "known239OriginalPreparedOffline": true,
+    "generatedHashMatchesPreviouslyVerifiedPatch": true,
+    "windowsProcessPreflightReadOnlyChecked": true,
+    "installedFileModifiedDuringDocumentation": false,
+    "additionalModelCalls": 0
+  }
+}
