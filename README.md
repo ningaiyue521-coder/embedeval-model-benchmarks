@@ -6,7 +6,7 @@
 
 | 题库 | 已测模型 | 已测档位组合 | 计分题次 |
 |:---:|:---:|:---:|:---:|
-| **614 题** | **14 款** | **47 组** | **28,858** |
+| **614 题** | **14 款** | **48 组** | **29,472** |
 
 > 冻结 **L0 静态检查 + L3 规则检查**；未编译、仿真或实机验证。规则分不等于真实修复率，本项目不是 EmbedEval 官方榜单。
 
@@ -36,7 +36,7 @@
 
 | 模型 | Low | Medium | High | Xhigh（极高） | Max |
 |:---|---:|---:|---:|---:|---:|
-| Gemini 4 Hydrogen | — | — | **94.63 / 581**\* | — | — |
+| Gemini 4 Hydrogen | 93.81 / 576 | — | **94.63 / 581**\* | — | — |
 | Gemini 4 Neon | — | **94.63 / 581** | — | — | — |
 | GPT-6.3 Astra | 93.00 / 571 | 93.81 / 576 | 93.49 / 574 | **93.97 / 577** | **93.97 / 577** |
 | GPT-6.2 Astra | 90.23 / 554 | — | 91.69 / 563 | 92.51 / 568 | **93.32 / 573** |
@@ -54,6 +54,8 @@
 \* **Gemini 4 Hydrogen** 本次新增 Antigravity 纯单一档位 `high` 全量 614 题实测（**581/614 = 94.63 分**，追平 Gemini 4 Neon `medium`）；此前混合续跑成绩为 Q1–Q328 Cursor CLI `xhigh`（307/328 = 93.60）+ Q329–Q614 Antigravity `high`（271/286 = 94.76），合并通过 **578/614（94.14 分）**。**Gemini 4 Neon** 为 Antigravity 下的纯单一档位 `medium` 完整 614 题实测（**581/614 = 94.63 分**）。
 
 ![各模型最高已测规则分，统一以 614 题为分母，档位分别标注](assets/best-complete-scores-20261212.svg)
+
+**2026-12-12 更新（Hydrogen Low）：**新增 **Gemini 4 Hydrogen (Low)** Antigravity 纯单一档位全量 614 题单次实测（独立会话、0 异常、0 空答卷），通过 **576/614（93.81 分）**。[Hydrogen Low 详细报告](results/gemini-4-hydrogen-low-antigravity-20261212.md)
 
 **2026-12-12 更新（Hydrogen High）：**新增 **Gemini 4 Hydrogen (High)** Antigravity 纯单一档位全量 614 题单次实测（EmbedEval Arena 独立会话、0 异常、0 空答卷），通过 **581/614（94.63 分）**，并列总榜第 1。[Hydrogen High 详细报告](results/gemini-4-hydrogen-high-antigravity-20261212.md)
 
@@ -79,6 +81,7 @@
 |:---|:---|:---|
 | 14 款模型成绩总表 | [汇总数据](results/all-models-summary-20261212.json) | 47 组全量 614 题成绩（含 Astra 6.3 五档、Hydrogen High、Neon Medium 与 Hydrogen 混合续跑） |
 | 最新总排名与档位排名 | [当前排名](results/rankings-20261212.md) | 统一分母 614 |
+| Gemini 4 Hydrogen (Low) | [614 题成绩](results/gemini-4-hydrogen-low-antigravity-20261212.md) | Antigravity 纯 `low` 全量 614 题（576/614 = 93.81） |
 | Gemini 4 Hydrogen (High) | [614 题成绩](results/gemini-4-hydrogen-high-antigravity-20261212.md) | Antigravity 纯 `high` 全量 614 题（581/614 = 94.63） |
 | GPT-6.3 Astra 五档 | [3,070 份首答成绩](results/gpt-6.3-astra-five-efforts-20261212.md) | Low、Medium、High、Xhigh、Max；Codex CLI 0.177.3，冻结规则逐项离线复评 |
 | Gemini 4 Neon (Medium) | [614 题成绩](results/gemini-4-neon-medium-antigravity-20261210.md) | Antigravity 纯 `medium` 全量 614 题（581/614 = 94.63） |
@@ -127,6 +130,7 @@ python verify_neon_results.py
 python verify_gpt63_results.py
 python verify_gpt63_four_efforts_results.py
 python verify_hydrogen_high_results.py
+python verify_hydrogen_low_results.py
 ```
 
 <details>

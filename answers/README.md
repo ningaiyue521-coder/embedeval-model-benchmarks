@@ -82,6 +82,10 @@ Sol 和 Astra 共 4,912 份首答，覆盖两款模型各四档。运行 `python
 
 - [20261212-gemini-4-hydrogen-high-antigravity.jsonl](20261212-gemini-4-hydrogen-high-antigravity.jsonl) · 614 份（Antigravity 纯 `high` 完整 614 题单次首答，通过 **581/614 = 94.63 分**，运行 `python verify_hydrogen_high_results.py` 核验）。
 
+## 2026-12-12 Gemini 4 Hydrogen (Low)
+
+- [20261212-gemini-4-hydrogen-low-antigravity.jsonl](20261212-gemini-4-hydrogen-low-antigravity.jsonl) · 614 份（Antigravity 纯 `low` 完整 614 题单次首答，通过 **576/614 = 93.81 分**，运行 `python verify_hydrogen_low_results.py` 核验）。
+
 ## 2026-12-12 GPT-6.3 Astra / Low、Medium、High、Xhigh
 
 新增四档各 614 份首答，保留上述 Max，五档共 3,070 份。运行 `python verify_gpt63_four_efforts_results.py` 核验新增四档及最新总表，加 `--regrade` 可逐项离线复评，不调用模型。
