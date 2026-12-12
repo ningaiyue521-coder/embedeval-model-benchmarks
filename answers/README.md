@@ -77,3 +77,7 @@ Sol 和 Astra 共 4,912 份首答，覆盖两款模型各四档。运行 `python
 
 - [20261212-gpt-6.3-astra-max.jsonl](20261212-gpt-6.3-astra-max.jsonl) · 614 份首答，通过 **577/614 = 93.97 分**。
 - Codex CLI 0.177.3，纯 Max；`python verify_gpt63_results.py` 核验，安装固定检查器后加 `--regrade` 可逐项离线复评。
+
+## 2026-12-12 Gemini 4 Hydrogen (High)
+
+- [20261212-gemini-4-hydrogen-high-antigravity.jsonl](20261212-gemini-4-hydrogen-high-antigravity.jsonl) · 614 份（Antigravity 纯 `high` 完整 614 题单次首答，通过 **581/614 = 94.63 分**，运行 `python verify_hydrogen_high_results.py` 核验）。

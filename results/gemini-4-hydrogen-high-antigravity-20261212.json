@@ -1,0 +1,31 @@
+{
+  "round": "antigravity-hydrogen-high-614-20261212",
+  "arenaRunId": "7eb9dbfbd5cc4184",
+  "model": "Gemini 4 Hydrogen",
+  "effort": "high",
+  "harness": "Antigravity",
+  "total": 614,
+  "catalogTotal": 614,
+  "complete": true,
+  "passed": 581,
+  "failed": 33,
+  "errors": [],
+  "score100": 94.63,
+  "subsetScore100": 94.63,
+  "bySdk": {
+    "zephyr": {
+      "total": 43,
+      "passed": 42
+    },
+    "embedded-linux": {
+      "total": 569,
+      "passed": 537
+    },
+    "esp-idf": {
+      "total": 2,
+      "passed": 2
+    }
+  },
+  "scope": "仅官方 L0 静态检查 + L3 规则检查；未编译、未仿真、未实机验证",
+  "revision": "fdbcb9b93476149cce2d395532bf5164811fe053"
+}
