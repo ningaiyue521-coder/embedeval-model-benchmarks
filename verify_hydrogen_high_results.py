@@ -9,7 +9,7 @@ from pathlib import Path
 import verify_gpt63_results
 
 ROOT = Path(__file__).resolve().parent
-PREVIOUS_SUMMARY = "results/all-models-summary-20261212.json"
+PREVIOUS_SUMMARY = "results/all-models-summary-20261212-max.json"
 SUMMARY = "results/all-models-summary-20261212-hydrogen-high.json"
 HYDRO_SUMMARY = "results/gemini-4-hydrogen-high-antigravity-20261212.json"
 HYDRO_JSONL = "answers/20261212-gemini-4-hydrogen-high-antigravity.jsonl"

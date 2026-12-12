@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent
 ANSWERS = 'answers/20261212-gpt-6.3-astra-max.jsonl'
 RESULT = 'results/gpt-6.3-astra-max-20261212.json'
 PREVIOUS = 'results/all-models-summary-20261210-neon.json'
-COMBINED = 'results/all-models-summary-20261212.json'
+COMBINED = 'results/all-models-summary-20261212-max.json'
 
 
 def read(path):

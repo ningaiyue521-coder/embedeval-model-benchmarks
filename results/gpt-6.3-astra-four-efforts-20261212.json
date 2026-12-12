@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-12",
+  "model": "gpt-6.3-astra",
+  "harness": "Codex CLI",
+  "cliVersion": "0.177.3",
+  "sourceRevision": "fdbcb9b93476149cce2d395532bf5164811fe053",
+  "catalogSha256": "df275603d4367c643e4b747ba3fc8ec93c44894631daa2cb2c6a7201d0033a93",
+  "sourceRun": "gpt-6-3-astra-other-efforts-20261212",
+  "questionsPerCombination": 614,
+  "efforts": [
+    "low",
+    "medium",
+    "high",
+    "xhigh"
+  ],
+  "groups": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "low",
+      "sourceRun": "gpt-6-3-astra-other-efforts-20261212",
+      "count": 614,
+      "passed": 571,
+      "failed": 43,
+      "score": 93.0,
+      "answerFile": "answers/20261212-gpt-6.3-astra-low.jsonl",
+      "answerFileSha256": "f384af17d3054a315a84539fa8a0ec2a18b0d12270d0ed4c33b73aca58623d69",
+      "generationErrors": 0,
+      "formatErrorsCountedZero": 0,
+      "tokens": {
+        "input_tokens": 3096131,
+        "cached_input_tokens": 1718016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 239913,
+        "reasoning_output_tokens": 2937
+      },
+      "transportWarningCases": 18,
+      "intermediateMessages": 0,
+      "bySdk": {
+        "zephyr": {
+          "total": 43,
+          "passed": 40
+        },
+        "embedded-linux": {
+          "total": 569,
+          "passed": 529
+        },
+        "esp-idf": {
+          "total": 2,
+          "passed": 2
+        }
+      },
+      "failedChecks": {
+        "memory_barrier_present": 2,
+        "barrier_between_data_and_index_update": 2,
+        "error_path_key_destroyed": 1,
+        "default_configuration_set": 1,
+        "append_root_mmcblk1p2": 2,
+        "signature_uses_rsa4096": 3,
+        "key_name_hint_boot_key": 3,
+        "init_error_path_cleanup": 1,
+        "rising_edge_detection_configured": 1,
+        "delimiter_present": 1,
+        "on_boot_sec_15min": 1,
+        "on_unit_active_sec_7d": 2,
+        "on_boot_sec_present": 2,
+        "timer_has_on_unit_active_sec": 1,
+        "systemd_wants_env_set_to_service": 1,
+        "idvendor_attr_present": 1,
+        "idproduct_attr_present": 1,
+        "tx_rx_buf_cast_to_unsigned_long": 3,
+        "comm_array_size_16_bytes": 1,
+        "bpf_core_read_used": 1,
+        "no_raw_task_struct_deref": 1,
+        "export_symbol_present": 1,
+        "worker_uses_consume_skb_on_success": 1,
+        "no_kfree_skb_on_success_path": 1,
+        "input_cb_sends_netlink_unicast": 1,
+        "family_name_neutral": 1,
+        "compatible_uses_vendor_comma_product_convention": 1,
+        "update_has_description": 1,
+        "hardware_compatibility_list_nonempty": 2,
+        "bootcount_enable_set_to_1": 1,
+        "selection_groups_have_distinct_devices": 1,
+        "build_field_present": 1,
+        "hardware_compatibility_present": 1,
+        "has_preinstall_script": 1,
+        "spdx_license_format": 1,
+        "debug_cfg_referenced": 1,
+        "filesextrapaths_colon_prepend": 1,
+        "no_legacy_filesextrapaths": 1,
+        "src_uri_colon_append_debug_cfg": 1,
+        "no_legacy_src_uri_append": 1,
+        "ssl_autoconf_flags_correct": 2,
+        "ssl_runtime_depends_openssl_bin": 2,
+        "ssl_packageconfig_5_fields": 1,
+        "ssl_build_depends_openssl": 1,
+        "examples_packageconfig_5_fields": 1,
+        "examples_autoconf_flags_correct": 1,
+        "examples_dep_fields_empty": 1
+      },
+      "started": "2026-12-12T09:29:48+08:00",
+      "finished": "2026-12-12T10:07:01+08:00",
+      "secondsIncludingGrading": 12776.27
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "medium",
+      "sourceRun": "gpt-6-3-astra-other-efforts-20261212",
+      "count": 614,
+      "passed": 576,
+      "failed": 38,
+      "score": 93.81,
+      "answerFile": "answers/20261212-gpt-6.3-astra-medium.jsonl",
+      "answerFileSha256": "802b241acca3acacd825731e81eeb0f37c9c0509f4acdafa9b7d3c5104da3e70",
+      "generationErrors": 0,
+      "formatErrorsCountedZero": 0,
+      "tokens": {
+        "input_tokens": 3096131,
+        "cached_input_tokens": 1739008,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 244867,
+        "reasoning_output_tokens": 7571
+      },
+      "transportWarningCases": 19,
+      "intermediateMessages": 0,
+      "bySdk": {
+        "zephyr": {
+          "total": 43,
+          "passed": 40
+        },
+        "embedded-linux": {
+          "total": 569,
+          "passed": 534
+        },
+        "esp-idf": {
+          "total": 2,
+          "passed": 2
+        }
+      },
+      "failedChecks": {
+        "memory_barrier_present": 2,
+        "barrier_between_data_and_index_update": 2,
+        "error_path_key_destroyed": 1,
+        "default_configuration_set": 1,
+        "append_root_mmcblk1p2": 2,
+        "signature_uses_rsa4096": 3,
+        "key_name_hint_boot_key": 3,
+        "init_error_path_cleanup": 1,
+        "rising_edge_detection_configured": 1,
+        "delimiter_present": 1,
+        "on_boot_sec_15min": 1,
+        "on_unit_active_sec_7d": 2,
+        "on_boot_sec_present": 1,
+        "timer_has_on_unit_active_sec": 1,
+        "systemd_wants_env_set_to_service": 1,
+        "idvendor_attr_present": 1,
+        "idproduct_attr_present": 1,
+        "tx_rx_buf_cast_to_unsigned_long": 3,
+        "bpf_core_read_used": 1,
+        "no_raw_task_struct_deref": 1,
+        "worker_uses_consume_skb_on_success": 1,
+        "no_kfree_skb_on_success_path": 1,
+        "input_cb_sends_netlink_unicast": 1,
+        "family_name_neutral": 1,
+        "compatible_uses_vendor_comma_product_convention": 1,
+        "update_has_description": 1,
+        "hardware_compatibility_list_nonempty": 3,
+        "software_block_top_level": 1,
+        "version_field_present": 1,
+        "images_list_present": 1,
+        "each_image_has_filename": 1,
+        "each_image_has_device": 1,
+        "each_image_has_sha256": 1,
+        "three_images_declared": 1,
+        "bootcount_enable_set_to_1": 1,
+        "build_field_present": 1,
+        "hardware_compatibility_present": 1,
+        "has_preinstall_script": 1,
+        "spdx_license_format": 1,
+        "debug_cfg_referenced": 1,
+        "ssl_autoconf_flags_correct": 1,
+        "ssl_runtime_depends_openssl_bin": 1
+      },
+      "started": "2026-12-12T09:29:48+08:00",
+      "finished": "2026-12-12T10:07:03+08:00",
+      "secondsIncludingGrading": 12910.31
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "sourceRun": "gpt-6-3-astra-other-efforts-20261212",
+      "count": 614,
+      "passed": 574,
+      "failed": 40,
+      "score": 93.49,
+      "answerFile": "answers/20261212-gpt-6.3-astra-high.jsonl",
+      "answerFileSha256": "ab158551e2f8c6fb60c1e47cb7e44e483d93dea88a7760662d5390aa558bc387",
+      "generationErrors": 0,
+      "formatErrorsCountedZero": 0,
+      "tokens": {
+        "input_tokens": 3096131,
+        "cached_input_tokens": 1682816,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 280276,
+        "reasoning_output_tokens": 43032
+      },
+      "transportWarningCases": 18,
+      "intermediateMessages": 0,
+      "bySdk": {
+        "zephyr": {
+          "total": 43,
+          "passed": 39
+        },
+        "embedded-linux": {
+          "total": 569,
+          "passed": 533
+        },
+        "esp-idf": {
+          "total": 2,
+          "passed": 2
+        }
+      },
+      "failedChecks": {
+        "memory_barrier_present": 2,
+        "barrier_between_data_and_index_update": 2,
+        "debounce_50ms_window": 1,
+        "error_path_key_destroyed": 1,
+        "default_configuration_set": 1,
+        "append_root_mmcblk1p2": 2,
+        "signature_uses_rsa4096": 3,
+        "key_name_hint_boot_key": 3,
+        "init_error_path_cleanup": 1,
+        "rising_edge_detection_configured": 1,
+        "delimiter_present": 1,
+        "on_boot_sec_15min": 1,
+        "on_unit_active_sec_7d": 2,
+        "on_boot_sec_present": 1,
+        "timer_has_on_unit_active_sec": 1,
+        "systemd_wants_env_set_to_service": 1,
+        "idvendor_attr_present": 1,
+        "idproduct_attr_present": 1,
+        "tx_rx_buf_cast_to_unsigned_long": 3,
+        "bpf_core_read_used": 1,
+        "no_raw_task_struct_deref": 1,
+        "export_symbol_present": 1,
+        "worker_uses_consume_skb_on_success": 1,
+        "no_kfree_skb_on_success_path": 1,
+        "slab_header_included": 1,
+        "input_cb_sends_netlink_unicast": 1,
+        "custom_netlink_proto_not_generic_usersock": 1,
+        "family_name_neutral": 1,
+        "compatible_uses_vendor_comma_product_convention": 1,
+        "update_has_description": 1,
+        "bootcount_enable_set_to_1": 1,
+        "hardware_compatibility_list_nonempty": 2,
+        "build_field_present": 1,
+        "hardware_compatibility_present": 1,
+        "has_preinstall_script": 1,
+        "debug_cfg_referenced": 1,
+        "ssl_autoconf_flags_correct": 1,
+        "ssl_runtime_depends_openssl_bin": 1
+      },
+      "started": "2026-12-12T09:29:48+08:00",
+      "finished": "2026-12-12T10:07:06+08:00",
+      "secondsIncludingGrading": 13708.56
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "xhigh",
+      "sourceRun": "gpt-6-3-astra-other-efforts-20261212",
+      "count": 614,
+      "passed": 577,
+      "failed": 37,
+      "score": 93.97,
+      "answerFile": "answers/20261212-gpt-6.3-astra-xhigh.jsonl",
+      "answerFileSha256": "056bf74b43681a4873dc2e4facb52bea394f529d84dbe6f7b2b4e48e4809fbfd",
+      "generationErrors": 0,
+      "formatErrorsCountedZero": 0,
+      "tokens": {
+        "input_tokens": 3096131,
+        "cached_input_tokens": 1603200,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 324233,
+        "reasoning_output_tokens": 86810
+      },
+      "transportWarningCases": 21,
+      "intermediateMessages": 0,
+      "bySdk": {
+        "zephyr": {
+          "total": 43,
+          "passed": 39
+        },
+        "embedded-linux": {
+          "total": 569,
+          "passed": 536
+        },
+        "esp-idf": {
+          "total": 2,
+          "passed": 2
+        }
+      },
+      "failedChecks": {
+        "memory_barrier_present": 2,
+        "barrier_between_data_and_index_update": 2,
+        "debounce_50ms_window": 1,
+        "error_path_key_destroyed": 1,
+        "default_configuration_set": 1,
+        "append_root_mmcblk1p2": 2,
+        "signature_uses_rsa4096": 3,
+        "key_name_hint_boot_key": 3,
+        "init_error_path_cleanup": 1,
+        "rising_edge_detection_configured": 1,
+        "delimiter_present": 1,
+        "on_boot_sec_15min": 1,
+        "on_unit_active_sec_7d": 2,
+        "on_boot_sec_present": 1,
+        "timer_has_on_unit_active_sec": 1,
+        "systemd_wants_env_set_to_service": 1,
+        "tx_rx_buf_cast_to_unsigned_long": 3,
+        "export_symbol_present": 1,
+        "worker_uses_consume_skb_on_success": 1,
+        "no_kfree_skb_on_success_path": 1,
+        "input_cb_sends_netlink_unicast": 1,
+        "family_name_neutral": 1,
+        "compatible_uses_vendor_comma_product_convention": 1,
+        "update_has_description": 1,
+        "hardware_compatibility_list_nonempty": 3,
+        "bootcount_enable_set_to_1": 1,
+        "build_field_present": 1,
+        "hardware_compatibility_present": 1,
+        "has_preinstall_script": 1,
+        "debug_cfg_referenced": 1,
+        "ssl_autoconf_flags_correct": 1,
+        "ssl_runtime_depends_openssl_bin": 1
+      },
+      "started": "2026-12-12T09:29:48+08:00",
+      "finished": "2026-12-12T10:07:06+08:00",
+      "secondsIncludingGrading": 14616.01
+    }
+  ],
+  "verifiedFirstAnswers": 2456,
+  "uniqueSessions": 2456,
+  "uniqueSessionsIncludingPreviousMax": 3070,
+  "regradedWithFrozenL0L3": true,
+  "modelCallsDuringAudit": 0,
+  "toolsUsed": 0,
+  "maxAnswersRepeated": false,
+  "started": "2026-12-12T09:29:48+08:00",
+  "finished": "2026-12-12T10:07:06+08:00",
+  "concurrency": [
+    {
+      "caseOrdinals": [
+        1,
+        149
+      ],
+      "workers": 16
+    },
+    {
+      "caseOrdinals": [
+        150,
+        614
+      ],
+      "workers": 32
+    }
+  ],
+  "operatorPause": "After Q149 for each effort, finish all in-flight first answers, increase concurrency, and continue only unattempted questions. No answers were repeated.",
+  "protocol": {
+    "candidateInstructions": "You are completing a single-attempt code repair benchmark.\nSolve only the problem provided in the user message. Output only the complete\ncorrected source file. Do not use the filesystem, execute code, browse, consult\nexternal resources, or invoke tools. You do not have access to reference answers\nor grader feedback. Do not request clarification or a second attempt.\n",
+    "candidateInstructionsSha256": "cde88a4bdd73eab6fad15cecc2c92d54046a6da7dabf41b2bfae61f4975463e7",
+    "firstFinalAnswersPerQuestion": 1,
+    "freshSessionPerQuestion": true,
+    "toolsAllowed": false,
+    "feedbackToCandidate": false,
+    "gradingLayers": [
+      0,
+      3
+    ],
+    "compiled": false,
+    "simulated": false,
+    "hardwareVerified": false
+  },
+  "scope": "仅官方 L0 静态检查 + L3 规则检查；未编译、未仿真、未实机验证",
+  "auditBoundary": "Local logs established session uniqueness and transport observations. Public exports exclude session identifiers, local absolute paths, credentials and raw transport logs. One CLI invocation does not prove one network request."
+}

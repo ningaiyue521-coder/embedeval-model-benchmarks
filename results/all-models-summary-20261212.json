@@ -1,9 +1,9 @@
 {
   "date": "2026-12-12",
   "modelsCount": 14,
-  "combinations": 42,
+  "combinations": 47,
   "denominatorPerCombination": 614,
-  "scoredAttempts": 25788,
+  "scoredAttempts": 28858,
   "rankingDefinition": "Descending best measured score for each model; efforts differ and are explicitly labeled.",
   "missingFinalAnswerPolicy": "Historical no-answer attempts retain their published policy. In the 2026-11-06 and 2026-11-18 rounds transport failures without a first answer may be resubmitted. Produced first answers are never replaced.",
   "sourceSummaries": [
@@ -42,28 +42,17 @@
     {
       "path": "results/gpt-6.3-astra-max-20261212.json",
       "sha256": "62fa2f6e0b7f5e0561cf70d5ac7bcc5447d39694cafbbd27af513f1358546751"
+    },
+    {
+      "path": "results/gemini-4-hydrogen-high-antigravity-20261212.json",
+      "sha256": "3f431e047941458daee20704663a089c276816e90862209c9e0585bcd327cf3a"
+    },
+    {
+      "path": "results/gpt-6.3-astra-four-efforts-20261212.json",
+      "sha256": "b12413553229eb82955a8415db67c671b7d4e071e5e19066012c0669c83881da"
     }
   ],
   "models": [
-    {
-      "model": "gemini-4-neon",
-      "displayName": "Gemini 4 Neon",
-      "groups": {
-        "medium": {
-          "effort": "medium",
-          "harness": "Antigravity",
-          "passed": 581,
-          "score": 94.63,
-          "denominator": 614
-        }
-      },
-      "best": {
-        "effort": "medium",
-        "passed": 581,
-        "score": 94.63,
-        "denominator": 614
-      }
-    },
     {
       "model": "gemini-4-hydrogen",
       "displayName": "Gemini 4 Hydrogen",
@@ -87,12 +76,38 @@
               "total": 286
             }
           }
+        },
+        "high": {
+          "effort": "high",
+          "harness": "Antigravity",
+          "passed": 581,
+          "score": 94.63,
+          "denominator": 614
         }
       },
       "best": {
-        "effort": "xhigh+high",
-        "passed": 578,
-        "score": 94.14,
+        "effort": "high",
+        "passed": 581,
+        "score": 94.63,
+        "denominator": 614
+      }
+    },
+    {
+      "model": "gemini-4-neon",
+      "displayName": "Gemini 4 Neon",
+      "groups": {
+        "medium": {
+          "effort": "medium",
+          "harness": "Antigravity",
+          "passed": 581,
+          "score": 94.63,
+          "denominator": 614
+        }
+      },
+      "best": {
+        "effort": "medium",
+        "passed": 581,
+        "score": 94.63,
         "denominator": 614
       }
     },
@@ -100,6 +115,30 @@
       "model": "gpt-6.3-astra",
       "displayName": "GPT-6.3 Astra",
       "groups": {
+        "low": {
+          "effort": "low",
+          "passed": 571,
+          "score": 93.0,
+          "denominator": 614
+        },
+        "medium": {
+          "effort": "medium",
+          "passed": 576,
+          "score": 93.81,
+          "denominator": 614
+        },
+        "high": {
+          "effort": "high",
+          "passed": 574,
+          "score": 93.49,
+          "denominator": 614
+        },
+        "xhigh": {
+          "effort": "xhigh",
+          "passed": 577,
+          "score": 93.97,
+          "denominator": 614
+        },
         "max": {
           "effort": "max",
           "passed": 577,
@@ -108,7 +147,7 @@
         }
       },
       "best": {
-        "effort": "max",
+        "effort": "xhigh",
         "passed": 577,
         "score": 93.97,
         "denominator": 614

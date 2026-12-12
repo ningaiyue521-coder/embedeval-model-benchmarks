@@ -2,9 +2,10 @@
 
 | 状态 | 报告 | 机器可读数据 |
 |---|---|---|
-| 主表 · 14 款模型、43 组全量 614 题 | [返回首页](../README.md) | [统一分母 614 的最新汇总](all-models-summary-20261212-hydrogen-high.json) |
-| 最新排名（2026-12-12） | [最高成绩总排名与档位排名](./rankings-20261212-hydrogen-high.md) | [最新汇总](all-models-summary-20261212-hydrogen-high.json) |
+| 主表 · 14 款模型、47 组全量 614 题 | [返回首页](../README.md) | [统一分母 614 的最新汇总](all-models-summary-20261212.json) |
+| 最新排名（2026-12-12） | [最高成绩总排名与档位排名](./rankings-20261212.md) | [最新汇总](all-models-summary-20261212.json) |
 | Gemini 4 Hydrogen (High) · 614 题 | [Antigravity 完整实测](gemini-4-hydrogen-high-antigravity-20261212.md) | [JSON](gemini-4-hydrogen-high-antigravity-20261212.json) |
+| GPT-6.3 Astra 五档 · 3,070 份首答 | [五档完整实测](gpt-6.3-astra-five-efforts-20261212.md) | [新增四档 JSON](gpt-6.3-astra-four-efforts-20261212.json) |
 | GPT-6.3 Astra / Max · 614 题 | [Codex CLI 0.177.3 完整实测](gpt-6.3-astra-max-20261212.md) | [JSON](gpt-6.3-astra-max-20261212.json) |
 | Gemini 4 Neon (Medium) · 614 题 | [Antigravity 完整实测](gemini-4-neon-medium-antigravity-20261210.md) | [JSON](gemini-4-neon-medium-antigravity-20261210.json) |
 | Gemini 4 Hydrogen · 混合续跑 614 题 | [Antigravity 续跑与合并](gemini-4-hydrogen-antigravity-continuation-20261207.md) | [JSON](gemini-4-hydrogen-antigravity-continuation-20261207.json) |
