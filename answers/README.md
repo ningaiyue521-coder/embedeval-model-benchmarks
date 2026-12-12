@@ -1,6 +1,6 @@
 # 首次答案
 
-42 份 JSONL 合计 **24,789 条记录**。其中七模型完整 Low / 极高总榜采用 8,596 份首答，后续三组 Max 采用 1,842 份首答；GPT-6.1 Terra 四档新增 2,456 份首答。新增 Grok 停止轮次包含 611 份首答和 3 条无最终答案的异常记录；其前 6 份答卷与历史样本重复，不作为新增模型答案计数。其他历史试跑、小样本或暂停记录不计入全量排名。
+47 份 JSONL 合计 **27,245 条记录**（含历史样本、暂停轮次及 Hydrogen 分段与合并的重复存档，不能作为主表计分题次）。其中七模型完整 Low / 极高总榜采用 8,596 份首答，后续三组 Max 采用 1,842 份首答；GPT-6.1 Terra 四档新增 2,456 份首答。新增 Grok 停止轮次包含 611 份首答和 3 条无最终答案的异常记录；其前 6 份答卷与历史样本重复，不作为新增模型答案计数。其他历史试跑、小样本或暂停记录不计入全量排名。
 
 `firstAnswer` 为首次最终答案，`checks` 为原始逐项规则结果。Grok 的 3 条异常记录中 `firstAnswer`、`answerHash` 和 `passed` 均为 `null`，不会冒充已评分失败答卷。
 
@@ -72,3 +72,8 @@ Sol 和 Astra 共 4,912 份首答，覆盖两款模型各四档。运行 `python
 ## 2026-12-10 Gemini 4 Neon (Medium)
 
 - [20261210-gemini-4-neon-medium-antigravity.jsonl](20261210-gemini-4-neon-medium-antigravity.jsonl) · 614 份（Antigravity 纯 `medium` 完整 614 题单次首答，通过 **581/614 = 94.63 分**，运行 `python verify_neon_results.py` 核验）。
+
+## 2026-12-12 GPT-6.3 Astra / Max
+
+- [20261212-gpt-6.3-astra-max.jsonl](20261212-gpt-6.3-astra-max.jsonl) · 614 份首答，通过 **577/614 = 93.97 分**。
+- Codex CLI 0.177.3，纯 Max；`python verify_gpt63_results.py` 核验，安装固定检查器后加 `--regrade` 可逐项离线复评。

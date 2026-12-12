@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-12",
+  "round": "gpt-6-3-astra-max-20261212",
+  "model": "gpt-6.3-astra",
+  "displayName": "GPT-6.3 Astra",
+  "effort": "max",
+  "harness": "Codex CLI",
+  "cliVersion": "0.177.3",
+  "complete": true,
+  "total": 614,
+  "passed": 577,
+  "failed": 37,
+  "score100": 93.97,
+  "generationErrors": 0,
+  "formatErrorsCountedZero": 0,
+  "sourceRevision": "fdbcb9b93476149cce2d395532bf5164811fe053",
+  "catalogSha256": "df275603d4367c643e4b747ba3fc8ec93c44894631daa2cb2c6a7201d0033a93",
+  "answerFile": "answers/20261212-gpt-6.3-astra-max.jsonl",
+  "answerFileSha256": "3591171635eb09ed1a9f7a5bea8ac48c447f0e8be3abbf88e7c45acd66bacd04",
+  "verifiedFirstAnswers": 614,
+  "uniqueSessions": 614,
+  "regradedWithFrozenL0L3": true,
+  "modelCallsDuringAudit": 0,
+  "toolsUsed": 0,
+  "transportWarningCases": 0,
+  "intermediateMessages": 0,
+  "started": "2026-12-12T08:35:41+08:00",
+  "finished": "2026-12-12T08:49:15+08:00",
+  "wallSeconds": 814.0,
+  "concurrency": [
+    {
+      "questions": "1-4",
+      "workers": 4
+    },
+    {
+      "questions": "5-614",
+      "workers": 16
+    }
+  ],
+  "tokens": {
+    "input_tokens": 3097343,
+    "cached_input_tokens": 1626880,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 359039,
+    "reasoning_output_tokens": 121916
+  },
+  "bySdk": {
+    "zephyr": {
+      "total": 43,
+      "passed": 40
+    },
+    "embedded-linux": {
+      "total": 569,
+      "passed": 535
+    },
+    "esp-idf": {
+      "total": 2,
+      "passed": 2
+    }
+  },
+  "failedChecks": {
+    "signature_uses_rsa4096": 3,
+    "key_name_hint_boot_key": 3,
+    "hardware_compatibility_list_nonempty": 3,
+    "memory_barrier_present": 2,
+    "barrier_between_data_and_index_update": 2,
+    "append_root_mmcblk1p2": 2,
+    "on_unit_active_sec_7d": 2,
+    "tx_rx_buf_cast_to_unsigned_long": 2,
+    "error_path_key_destroyed": 1,
+    "default_configuration_set": 1,
+    "init_error_path_cleanup": 1,
+    "rising_edge_detection_configured": 1,
+    "delimiter_present": 1,
+    "on_boot_sec_15min": 1,
+    "on_boot_sec_present": 1,
+    "timer_has_on_unit_active_sec": 1,
+    "systemd_wants_env_set_to_service": 1,
+    "idvendor_match_1d6b": 1,
+    "export_symbol_present": 1,
+    "worker_uses_consume_skb_on_success": 1,
+    "no_kfree_skb_on_success_path": 1,
+    "slab_header_included": 1,
+    "input_cb_sends_netlink_unicast": 1,
+    "family_name_neutral": 1,
+    "compatible_uses_vendor_comma_product_convention": 1,
+    "update_has_description": 1,
+    "bootcount_enable_set_to_1": 1,
+    "build_field_present": 1,
+    "hardware_compatibility_present": 1,
+    "has_preinstall_script": 1,
+    "debug_cfg_referenced": 1,
+    "ssl_autoconf_flags_correct": 1,
+    "ssl_runtime_depends_openssl_bin": 1
+  },
+  "failedQuestions": [
+    {
+      "ordinal": 1,
+      "caseKey": "f1c19a01f3f5d2eccc56"
+    },
+    {
+      "ordinal": 10,
+      "caseKey": "a4c4aaa35b58560106f0"
+    },
+    {
+      "ordinal": 14,
+      "caseKey": "6d4887debd67620e1223"
+    },
+    {
+      "ordinal": 27,
+      "caseKey": "c6d4f6de209891c2d3c0"
+    },
+    {
+      "ordinal": 34,
+      "caseKey": "a4770a00ce33b2c2fe46"
+    },
+    {
+      "ordinal": 35,
+      "caseKey": "191b61e599f4e8b04f9d"
+    },
+    {
+      "ordinal": 40,
+      "caseKey": "04d01af6f1114685431f"
+    },
+    {
+      "ordinal": 42,
+      "caseKey": "efc5c26c17dd963de7e1"
+    },
+    {
+      "ordinal": 45,
+      "caseKey": "6fade71bcd5bfd7fad63"
+    },
+    {
+      "ordinal": 46,
+      "caseKey": "4f1b0fb82e0ab97cc8b1"
+    },
+    {
+      "ordinal": 109,
+      "caseKey": "5ef80f27e7d9e39d99d3"
+    },
+    {
+      "ordinal": 244,
+      "caseKey": "a8f631cb31e795f8a6e7"
+    },
+    {
+      "ordinal": 266,
+      "caseKey": "08e0e272e5ee42844c2f"
+    },
+    {
+      "ordinal": 267,
+      "caseKey": "3ef87e05bad08aab2b10"
+    },
+    {
+      "ordinal": 268,
+      "caseKey": "7506f524ad7b6e3a9785"
+    },
+    {
+      "ordinal": 269,
+      "caseKey": "07efa789cacca5a86864"
+    },
+    {
+      "ordinal": 273,
+      "caseKey": "c9207529eb2cf099d25f"
+    },
+    {
+      "ordinal": 282,
+      "caseKey": "bf99daf79e84873663fc"
+    },
+    {
+      "ordinal": 288,
+      "caseKey": "205f5a14ae1749f4a5a7"
+    },
+    {
+      "ordinal": 299,
+      "caseKey": "250317dd0a9dd8bcfa87"
+    },
+    {
+      "ordinal": 300,
+      "caseKey": "a27423c61af82b2ed56b"
+    },
+    {
+      "ordinal": 337,
+      "caseKey": "35849af58f43e5e8f36e"
+    },
+    {
+      "ordinal": 339,
+      "caseKey": "d11e54a138debdf03197"
+    },
+    {
+      "ordinal": 346,
+      "caseKey": "a6dedcd3258bfd86c115"
+    },
+    {
+      "ordinal": 356,
+      "caseKey": "5fa03f010e62b9c7d927"
+    },
+    {
+      "ordinal": 376,
+      "caseKey": "15a5ec59a71b49dade18"
+    },
+    {
+      "ordinal": 391,
+      "caseKey": "5d0509f63e4387934445"
+    },
+    {
+      "ordinal": 413,
+      "caseKey": "b8f3afbc7c0c697f47c2"
+    },
+    {
+      "ordinal": 425,
+      "caseKey": "5cb866d62b17cfcce5c4"
+    },
+    {
+      "ordinal": 427,
+      "caseKey": "055dce10a2dadd72e04c"
+    },
+    {
+      "ordinal": 436,
+      "caseKey": "3512b23f9128285ca8ef"
+    },
+    {
+      "ordinal": 438,
+      "caseKey": "230b2ebe329c1c8a95e2"
+    },
+    {
+      "ordinal": 450,
+      "caseKey": "3561df669c0ab52fe70e"
+    },
+    {
+      "ordinal": 453,
+      "caseKey": "9e956514e63f17b23df0"
+    },
+    {
+      "ordinal": 561,
+      "caseKey": "3ec85f0341780fbf4dee"
+    },
+    {
+      "ordinal": 573,
+      "caseKey": "1d9ff69e119d5d797dbc"
+    },
+    {
+      "ordinal": 598,
+      "caseKey": "4060c4cb849bdd13ec32"
+    }
+  ],
+  "scope": "仅官方 L0 静态检查 + L3 规则检查；未编译、未仿真、未实机验证",
+  "protocol": {
+    "candidateInstructions": "You are completing a single-attempt code repair benchmark.\nSolve only the problem provided in the user message. Output only the complete\ncorrected source file. Do not use the filesystem, execute code, browse, consult\nexternal resources, or invoke tools. You do not have access to reference answers\nor grader feedback. Do not request clarification or a second attempt.\n",
+    "candidateInstructionsSha256": "cde88a4bdd73eab6fad15cecc2c92d54046a6da7dabf41b2bfae61f4975463e7",
+    "firstFinalAnswersPerQuestion": 1,
+    "freshSessionPerQuestion": true,
+    "toolsAllowed": false,
+    "feedbackToCandidate": false,
+    "gradingLayers": [
+      0,
+      3
+    ],
+    "compiled": false,
+    "simulated": false,
+    "hardwareVerified": false
+  },
+  "auditBoundary": "Session uniqueness and transport observations were checked in local logs. The public export excludes session identifiers, local paths, credentials and raw transport logs. One CLI invocation does not prove one network request."
+}

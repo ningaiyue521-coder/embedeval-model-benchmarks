@@ -157,6 +157,12 @@ def executable(explicit=None):
         if not candidate.is_file():
             raise FileNotFoundError(candidate)
         return str(candidate)
+    # The desktop app can prepend its bundled, older CLI to PATH. Prefer the
+    # official standalone entry point, whose current junction follows updates.
+    if os.name == 'nt' and os.environ.get('LOCALAPPDATA'):
+        standalone = Path(os.environ['LOCALAPPDATA'])/'Programs/OpenAI/Codex/bin/codex.exe'
+        if standalone.is_file():
+            return str(standalone.absolute())
     found = shutil.which('codex')
     if found and Path(found).suffix.lower() not in ('.cmd','.bat','.ps1'):
         return found
